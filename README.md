@@ -18,7 +18,7 @@ I build AI workflows that actually get adopted: defensive parsing, rate limit ha
 - **[Otoke?](https://otoke.vercel.app)**: a live audience Q&A tool. People answer from their phones with no sign in, and the host chooses which answers appear on the big screen. Next.js + Supabase on Vercel.
 - **[PASA](https://github.com/PASAest/PASA.ph)** ([live](https://pasaph.vercel.app)): a student marketplace for tutoring sessions and academic items, where payment is held in a wallet until the session is done or the buyer confirms delivery. One Expo (React Native) + Supabase codebase, shipped on Android, iPhone and the web.
 - **[bible-buddy](https://github.com/rjbeso-dev/bible-buddy)** ([live](https://biblebuddy.rjbeso.com)): a calm, editorial Bible reading and study app with grouped translations, side by side compare, and highlights and notes kept privately in the browser.
-- **Edith** (in progress): a free, self hosted design editor I'm building to replace Canva, for social graphics, posters and one page docs. Next.js + Fabric.js, running fully in the browser.
+- **[Edith](https://github.com/rjbeso-dev/Edith)** (in progress): a free, self hosted design editor I'm building to replace Canva, for social graphics, posters and one page docs. Next.js + Fabric.js, running fully in the browser.
 - **[portfolio](https://github.com/rjbeso-dev/portfolio)**: this portfolio site (Next.js 16, TypeScript, Tailwind, Framer Motion).
 
 ### Client work
